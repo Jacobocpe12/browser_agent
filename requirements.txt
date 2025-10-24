@@ -1,0 +1,19 @@
+# Core environment
+python>=3.10
+
+# Async / utilities
+nest-asyncio
+python-dotenv
+pydantic>=2.9
+pillow
+ipython
+
+# LLM / agent framework
+openai>=1.40.0
+langchain>=0.3.7
+langchain-core>=0.3.7
+langgraph>=0.0.48
+langchain-mcp-adapters>=0.1.2
+
+# Local package (editable install)
+-e .
